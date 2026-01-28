@@ -1,0 +1,28 @@
+AWS RESOURCE USAGE REPORT
+Date: Thu Jan 22 17:07:55 IST 2026
+Region: us-east-1
+----------------------------------------
+
+S3 Buckets:
+
+Running EC2 Instances:
+
+Stopped EC2 Instances (Cost Optimization Target):
+-------------------------
+|   DescribeInstances   |
++-----------------------+
+|  i-00d3925c5b5d5a248  |
++-----------------------+
+
+Unused EBS Volumes (Not Attached):
+
+Lambda Functions:
+
+IAM Users:
+
+Elastic Load Balancers:
+
+RDS Instances:
+
+Unused Elastic IPs (Not Associated):
+No unused Elastic IPs found.
